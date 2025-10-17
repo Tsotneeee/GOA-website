@@ -1,0 +1,21 @@
+body {
+  padding: 10px;
+  padding-top: 15px;
+  background-color: #0d0e0d;
+  color: white;
+  
+}
+
+.links {
+  margin: 10px;
+  padding: 7px 15px;
+  font-size: large;
+  text-decoration: none;
+  font-weight: 600;
+  color: #0ed277e1;
+}
+
+.links:hover {
+  text-decoration: underline;
+  background-color: #233423e2;
+}

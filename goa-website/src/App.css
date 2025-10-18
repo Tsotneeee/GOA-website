@@ -1,21 +1,48 @@
 body {
   padding: 10px;
   padding-top: 15px;
+  padding-bottom: 0px;
   background-color: #0d0e0d;
-  color: white;
-  
+  color: #0fec85;
+  font-size: 18px;
+}
+
+.footerText {
+  font-size: medium;
+  color: #08c46cb8;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #09d4753b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #08c36c1b;
+}
+
+.img1 {
+  border-color: #09d475d3;
+}
+
+.teacherImg {
+  border: 4px solid #09d475d3;
 }
 
 .links {
   margin: 10px;
   padding: 7px 15px;
-  font-size: large;
+  font-size: normal;
   text-decoration: none;
   font-weight: 600;
   color: #0ed277e1;
+  border-radius: 1px;
 }
 
 .links:hover {
   text-decoration: underline;
-  background-color: #233423e2;
+  background-color: #233423c5;
+  transition: linear 30ms;
 }

@@ -1,0 +1,10 @@
+.Form {
+    border: 2px solid #11a25ecd;
+    border-radius: 15px;
+}
+
+.borderPreset {
+    border: 3px solid #09d475d3;
+    border-radius: 20px;
+    aspect-ratio: 9/16;
+}
